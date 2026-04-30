@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>First page</title>
+
+    <style>
+        body {
+            background-color: black;
+            color: white;
+            font-family: Arial;
+        }
+
+        /* Animación del título */
+        h1 {
+            animation: mover 3s infinite alternate;
+        }
+
+        @keyframes mover {
+            0% { transform: translateY(0px); color: white; }
+            50% { transform: translateY(-10px); color: #00ffff; }
+            100% { transform: translateY(0px); color: white; }
+        }
+
+        /* Efecto en imágenes */
+        img {
+            transition: transform 0.4s, box-shadow 0.4s;
+        }
+
+        img:hover {
+            transform: scale(1.1);
+            box-shadow: 0px 0px 20px white;
+        }
+
+        /* Botón de inicio */
+        .inicio {
+            position: fixed;
+            top: 10px;
+            right: 10px;
+            background-color: white;
+            color: black;
+            padding: 10px 15px;
+            text-decoration: none;
+            border-radius: 10px;
+            font-weight: bold;
+        }
+
+        .inicio:hover {
+            background-color: cyan;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- Botón de inicio -->
+<a href="index.html" class="inicio">Inicio</a>
+
+<center><h1>Proyecto</h1></center>
+<h2>Cultura digital II</h2>
+
+<hr>
+
+<center>
+<table border="2">
+<tr>
+    <td><b><a href="#persona"> Mi persona favorita </a></b></td>
+    <td><b><a href="#lloro"> Y lloro</a></b></td>
+    <td><b><a href="#cerveza"> Una cerveza</a></b></td>
+</tr>
+
+<tr>
+    <td><img width="300" height="300" src="https://i1.sndcdn.com/artworks-000143325478-i7jsa3-t500x500.jpg"></td>
+    <td><img width="300" height="300" src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTNK39C3l95rR2ZxsWjKcULQ-3QlVbv95rWoA&s"></td>
+    <td><img width="300" height="300" src="https://images.genius.com/9ed4044cd5e355314fc9a63fc381d52a.1000x1000x1.png"></td>
+</tr>
+</table>
+</center>
+
+<h2>Resumen</h2>
+
+<section id="persona">
+<h3>Mi persona favorita</h3>
+<pre>
+Año de lanzamiento: 2019
+Album: #ELDISCO
+
+Es una balada romántica en la que, junto a Camila Cabello, se expresa el amor hacia una persona especial.
+</pre>
+
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/AJKzOgv5YNU" allowfullscreen></iframe>
+</center>
+</section>
+
+<section id="lloro">
+<h3>Y lloro</h3>
+<pre>
+Año de lanzamiento: 2003
+Álbum: De Viaje
+
+Expresa el dolor tras una ruptura amorosa.
+</pre>
+
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/VIajThsrZqM" allowfullscreen></iframe>
+</center>
+</section>
+
+<section id="cerveza">
+<h3>Una cerveza</h3>
+<pre>
+Año de lanzamiento: 2023
+Álbum: Pa Que Hablen
+
+Habla de olvidar a alguien con bebida y melancolía.
+</pre>
+
+<center>
+<iframe width="560" height="315" src="https://www.youtube.com/embed/WPnZJE3-SSM" allowfullscreen></iframe>
+</center>
+</section>
+
+</body>
+</html>
